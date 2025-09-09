@@ -1,0 +1,3 @@
+How to merge branches
+How to use Stash
+How to compare with Git Diff
