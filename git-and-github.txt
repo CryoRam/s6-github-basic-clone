@@ -1,0 +1,3 @@
+How to setup a SSH key
+How to push to a repo
+How to connect to a remote repo
