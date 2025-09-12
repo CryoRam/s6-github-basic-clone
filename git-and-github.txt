@@ -1,9 +1,6 @@
-<<<<<<< HEAD
 How to merge branches
 How to use Stash
 How to compare with Git Diff
-=======
 How to setup a SSH key
 How to push to a repo
 How to connect to a remote repo
->>>>>>> github
